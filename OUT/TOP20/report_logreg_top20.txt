@@ -1,0 +1,15 @@
+=== Rezime metrika ===
+Accuracy: 0.9912
+Precision: 1.0000
+Recall: 0.9762
+F1: 0.9880
+
+=== Classification report ===
+              precision    recall  f1-score   support
+
+      Benign       0.99      1.00      0.99        72
+      Malign       1.00      0.98      0.99        42
+
+    accuracy                           0.99       114
+   macro avg       0.99      0.99      0.99       114
+weighted avg       0.99      0.99      0.99       114

@@ -1,0 +1,28 @@
+{
+  "model_name": "rf",
+  "cv_f1": 0.952499534413494,
+  "best_params": {
+    "clf__max_depth": null,
+    "clf__max_features": null,
+    "clf__min_samples_leaf": 1,
+    "clf__min_samples_split": 2,
+    "clf__n_estimators": 200
+  },
+  "feature_names": [
+    "0.1471",
+    "184.6",
+    "25.38",
+    "2019",
+    "0.2654",
+    "0.3001",
+    "122.8",
+    "1001",
+    "153.4",
+    "17.99",
+    "0.7119",
+    "17.33",
+    "10.38",
+    "0.2776",
+    "1.095"
+  ]
+}

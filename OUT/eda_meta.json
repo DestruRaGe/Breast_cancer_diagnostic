@@ -1,0 +1,8 @@
+{
+  "n_samples": 568,
+  "n_features_total": 31,
+  "hist_top_n": 8,
+  "corr_top_n": 20,
+  "bins": 30,
+  "note": "EDA bez boxplotova (samo histogrami i korelaciona matrica)."
+}
